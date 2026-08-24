@@ -1,7 +1,9 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Fri Jul 17 00:30:46 2026
+from welcome import show_login
+from home import show_home
 
-@author: ernes
-"""
-
+if show_login():
+    print("Welcome to your library!")
+#    show_home()
+else:
+    print("Access Denied.")
+    
