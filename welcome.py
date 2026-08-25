@@ -45,4 +45,3 @@ def log_in():
 def quit_app():
     print("")
     
-    

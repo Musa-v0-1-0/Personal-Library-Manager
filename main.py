@@ -1,9 +1,16 @@
 from welcome import show_login
 from home import show_home
 
-if show_login():
-    print("Welcome to your library!")
-#    show_home()
-else:
-    print("Access Denied.")
-    
+running = True
+while running:
+    if show_login():
+        print("Welcome to your library!")
+        if show_home():
+            continue
+        else:
+            print("""Closing app...
+                  App closed.""")
+            running = False
+    else:
+        print("Access Denied.")
+

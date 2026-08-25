@@ -8,8 +8,11 @@ def filter_book():
     print("")
 def log_out():
     print("Log out selected.")
+    return True
 def quit_app():
-    print("")
+    print("Quit selcted.")
+    return False
+    
 
 def show_home():
     print("""=============
@@ -26,9 +29,9 @@ def show_home():
           """)
           
     choice = input("Input a number for your choice: ")
-    #A different way of approaching options than shown in "welcome.py"
+    #A different way of approaching multiple options than shown in "welcome.py"
     if choice in choices:
-        choices[choice]()
+        return choices[choice]()
     else:
         print("Invalid input.")
     
